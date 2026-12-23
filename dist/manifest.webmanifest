@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Tournament Builder",
+  "short_name": "Tournament Builder",
+  "description": "Create tournament pools, draft knockout layouts, record scores and manage standings offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12392e",
+  "theme_color": "#12392e",
+  "orientation": "any",
+  "lang": "en",
+  "categories": ["sports", "productivity"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

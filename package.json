@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"build":"node scripts/build-pwa.mjs","test":"node --test tests.mjs pwa-tests.mjs"}}
